@@ -1,6 +1,4 @@
-# Jacobo Avariento
-
-**Securing RWA & Tokenization · Security @ Midas.app · Offensive Security since 2005**
+# **Securing RWA & Tokenization · Security Strategy · Offensive Security since 2005**
 
 Currently I work on security for real-world assets and tokenization. Background in offensive security, smart contract auditing, product security and public vulnerability research.
 
